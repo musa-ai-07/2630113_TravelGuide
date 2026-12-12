@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trip Planner | Mohenjo-daro Travel Guide</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="top">
+    <h1 id="page-title">Explore Pakistan: Mohenjo-daro</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="visit.html">Visitor Information</a>
+      <a href="plan.html">Trip Planner</a>
+    </nav>
+  </header>
+
+  <main class="single">
+    <h2>Trip Planner</h2>
+    <p>Tell us about your trip and we will get in touch with ideas.</p>
+
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Traveller Details</legend>
+
+        <label for="fullname">Full name</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Your full name" required autofocus>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mobile">Mobile number</label>
+        <input type="tel" id="mobile" name="mobile" pattern="03[0-9]{9}" title="11 digits starting with 03, for example 03001234567" placeholder="03001234567">
+
+        <label for="city">Departure city</label>
+        <input type="text" id="city" name="city" list="cities">
+        <datalist id="cities">
+          <option value="Karachi">
+          <option value="Lahore">
+          <option value="Islamabad">
+          <option value="Hyderabad">
+          <option value="Sukkur">
+          <option value="Larkana">
+        </datalist>
+
+        <label for="travellers">Travellers</label>
+        <input type="number" id="travellers" name="travellers" min="1" max="12" value="1">
+      </fieldset>
+
+      <fieldset>
+        <legend>Trip Preferences</legend>
+
+        <label for="date">Arrival date</label>
+        <input type="date" id="date" name="date" min="2026-12-09" required>
+
+        <label for="time">Arrival time</label>
+        <input type="time" id="time" name="time">
+
+        <p class="group-title">Trip type</p>
+        <input id="opt1" type="radio" name="trip" value="solo"><label class="inline" for="opt1">Solo</label>
+        <input id="opt2" type="radio" name="trip" value="family" checked><label class="inline" for="opt2">Family</label>
+        <input id="opt3" type="radio" name="trip" value="friends"><label class="inline" for="opt3">Friends</label>
+
+        <label for="transport">Transport</label>
+        <select id="transport" name="transport">
+          <optgroup label="By road">
+            <option value="car" selected>Private car</option>
+            <option value="bus">Bus</option>
+          </optgroup>
+          <optgroup label="By air or rail">
+            <option value="flight">Flight</option>
+            <option value="train">Train</option>
+          </optgroup>
+        </select>
+
+        <p class="group-title">Activities</p>
+        <input id="opt4" type="checkbox" name="activity" value="photography"><label class="inline" for="opt4">Photography</label>
+        <input id="opt5" type="checkbox" name="activity" value="hiking"><label class="inline" for="opt5">Hiking</label>
+        <input id="opt6" type="checkbox" name="activity" value="food"><label class="inline" for="opt6">Food tour</label>
+        <input id="opt7" type="checkbox" name="activity" value="history"><label class="inline" for="opt7">History walk</label>
+
+        <label for="budget">Budget per person (PKR)</label>
+        <input type="range" id="budget" name="budget" min="5000" max="100000" step="5000" value="30000">
+
+        <label for="requests">Special requests</label>
+        <textarea id="requests" name="requests" rows="4" cols="40" maxlength="250"></textarea>
+
+        <input type="checkbox" id="agree" name="agree" required><label class="inline" for="agree">I agree to be contacted</label>
+      </fieldset>
+
+      <button type="submit">Send Plan</button>
+      <button type="reset">Clear</button>
+    </form>
+  </main>
+
+  <footer>
+    <address>Contact: <a href="mailto:info@explorepakistan.example">info@explorepakistan.example</a></address>
+    <p>Image credits: photographs of Mohenjo-daro from  Pixabay / Unsplash / Wikimedia Commons. </p>
+    <p>&copy; 2026 Explore Pakistan. Made by Musa Hasan, roll no 2630113.</p>
+  </footer>
+</body>
+</html>
